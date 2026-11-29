@@ -7,7 +7,7 @@
 
 | Темы | Папка исходников | Контрольная (ученикам) | Тренажёр (на уроке) |
 |---|---|---|---|
-| Второй уровень до мадда: полнозвучные буквы, лям в «Аллах», остановка, гунна, мим и нун с сукуном, ра, калькаля (разделы 1–8) | `do-madda/` | `proverka/do-madda-kontrolnaya.html` | `proverka/do-madda-trenazher.html` |
+| Первый уровень до мадда: полнозвучные буквы, лям в «Аллах», остановка, гунна, мим и нун с сукуном, ра, калькаля (разделы 1–8) | `do-madda/` | `proverka/do-madda-kontrolnaya.html` | `proverka/do-madda-trenazher.html` |
 | Правила мадда (раздел 9) | `madd/` | `proverka/madd-kontrolnaya.html` | `proverka/madd-trenazher.html` |
 
 Ссылки ученикам:
